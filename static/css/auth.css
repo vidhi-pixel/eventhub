@@ -1,0 +1,57 @@
+body {
+    background: #f5f6fa;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 800px;
+    margin: 60px auto;
+    display: flex;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+.left-box {
+    width: 40%;
+    background: #2d9cdb;
+    color: white;
+    padding: 40px;
+}
+
+.left-box h2 {
+    margin-top: 80px;
+}
+
+.right-box {
+    width: 60%;
+    background: white;
+    padding: 40px;
+}
+
+.right-box input,
+.right-box select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #2d9cdb;
+    border: none;
+    color: white;
+    font-size: 16px;
+}
+
+.terms {
+    margin: 10px 0;
+}
+
+.login-link {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.error {
+    color: red;
+}
