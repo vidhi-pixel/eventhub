@@ -1,99 +1,60 @@
-      body {
-            font-family: Arial, sans-serif;
-            background: linear-gradient(135deg, #667eea, #764ba2);
-            height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        .login-box {
-            background: #fff;
-            padding: 30px;
-            width: 350px;
-            border-radius: 10px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
-        }
+/* Body */
+body {
+    height: 100vh;
+    background: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
 
-        .login-box h2 {
-            text-align: center;
-            margin-bottom: 20px;
-            color: #333;
-        }
+/* Login Box */
+.login-container {
+    background: #ffffff;
+    padding: 30px;
+    width: 350px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
 
-        .form-group {
-            margin-bottom: 15px;
-        }
+/* Heading */
+.login-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
 
-        .form-group label {
-            display: block;
-            font-size: 14px;
-            margin-bottom: 5px;
-            color: #555;
-        }
+/* Inputs */
+.login-container input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
 
-        .form-group input {
-            width: 100%;
-            padding: 10px;
-            border-radius: 5px;
-            border: 1px solid #ccc;
-            font-size: 14px;
-        }
+    /* IMPORTANT (prevents freeze) */
+    pointer-events: auto;
+}
 
-        .form-group input:focus {
-            outline: none;
-            border-color: #667eea;
-        }
+/* Button */
+.login-container button {
+    width: 100%;
+    padding: 10px;
+    background: #007bff;
+    color: white;
+    border: none;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
 
-        .terms {
-            display: flex;
-            align-items: center;
-            font-size: 13px;
-        }
-
-        .terms input {
-            margin-right: 8px;
-        }
-
-        .forgot {
-            text-align: right;
-            margin-top: 5px;
-        }
-
-        .forgot a {
-            font-size: 13px;
-            color: #667eea;
-            text-decoration: none;
-        }
-
-        .forgot a:hover {
-            text-decoration: underline;
-        }
-
-        .login-btn {
-            width: 100%;
-            padding: 12px;
-            background: #667eea;
-            color: white;
-            border: none;
-            border-radius: 5px;
-            font-size: 16px;
-            cursor: pointer;
-            margin-top: 15px;
-        }
-
-        .login-btn:hover {
-            background: #5a67d8;
-        }
-
-        .signup-link {
-            text-align: center;
-            margin-top: 15px;
-            font-size: 14px;
-        }
-
-        .signup-link a {
-            color: #667eea;
-            text-decoration: none;
-            font-weight: bold;
-        }
+.login-container button:hover {
+    background: #0056b3;
+}

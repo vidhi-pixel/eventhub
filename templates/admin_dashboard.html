@@ -1,0 +1,53 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+
+<link rel="stylesheet" href="{% static 'css/admin.css' %}">
+
+</head>
+<body>
+
+<div class="admin-header">
+    <h1>Admin Dashboard</h1>
+</div>
+
+<div class="admin-container">
+
+    <div class="admin-sidebar">
+        <h3>Admin Panel</h3>
+        <ul>
+            <li><a href="#">Dashboard</a></li>
+            <li><a href="#">Users</a></li>
+            <li><a href="#">Vendors</a></li>
+            <li><a href="#">Reports</a></li>
+        </ul>
+    </div>
+
+    <div class="admin-content">
+        <h2>Welcome, {{ request.user.username }}</h2>
+
+        <div class="dashboard-cards">
+            <div class="card">
+                <h2>120</h2>
+                <p>Total Users</p>
+            </div>
+            <div class="card">
+                <h2>45</h2>
+                <p>Vendors</p>
+            </div>
+            <div class="card">
+                <h2>78</h2>
+                <p>Events</p>
+            </div>
+        </div>
+
+        <a href="{% url 'logout' %}" class="logout-btn">Logout</a>
+    </div>
+
+</div>
+
+
+</body>
+</html>

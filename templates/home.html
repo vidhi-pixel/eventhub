@@ -1,0 +1,99 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Hub</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">
+        Event<span>Hub</span>
+    </div>
+
+<nav class="icon-navbar">
+    <a href="{% url 'home' %}" class="icon-btn"><i class="fa fa-home"></i>Home</a>
+    <a href="{% url 'events' %}" class="icon-btn"><i class="fa fa-calendar-days"></i>Events</a>
+    <a href="{% url 'companies' %}" class="icon-btn"><i class="fa fa-building"></i>Companies</a>
+    <a href="{% url 'rentals' %}" class="icon-btn"><i class="fa fa-box"></i>Rentals</a>
+    <a href="{% url 'blogs' %}" class="icon-btn"><i class="fa fa-blog"></i>Blogs</a>
+    <a href="{% url 'about' %}" class="icon-btn"><i class="fa fa-circle-info"></i>About</a>
+    <a href="{% url 'contact' %}" class="icon-btn"><i class="fa fa-envelope"></i>Contact</a>
+</nav>
+
+<div class="nav-actions">
+        <a href="{% url 'login' %}" class="btn login-btn">
+            <i class="fa fa-sign-in-alt"></i> Login
+        </a>
+        <a href="{% url 'register' %}" class="btn register-btn">
+            <i class="fa fa-user-plus"></i> Register
+        </a>
+    </div>
+</header>
+
+<main>
+
+<section class="hero">
+    <img src="{% static 'images/home.jpg' %}" alt="Event Banner">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-text">
+        <h1>Where Every Moment Becomes a Memory</h1>
+        <p>Event Hub – Crafting Unforgettable Celebrations</p>
+
+
+    </div>
+</section>
+  <section class="app-footer">
+        <div class="footer-container">
+
+            <div class="footer-box">
+                <h2 class="footer-logo">EventHub</h2>
+                <p>
+                    EventHub creates unforgettable celebrations with elegant designs,
+                    trusted vendors, and seamless event planning.
+                </p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Events</a></li>
+                    <li><a href="#">Vendors</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-box">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Ahmedabad, Gujarat</p>
+                <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                <p><i class="fas fa-envelope"></i> eventhub@gmail.com</p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-x-twitter"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 EventHub. All Rights Reserved.
+        </div>
+    </section>
+
+
+</body>
+</html>

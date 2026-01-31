@@ -29,9 +29,15 @@
         <button type="submit" class="login-btn">Login</button>
     </form>
 
+
     <div class="signup-link">
         New user? <a href="{% url 'register' %}">Register</a>
     </div>
+    {% if messages %}
+  {% for message in messages %}
+    <p style="color:red;">{{ message }}</p>
+  {% endfor %}
+{% endif %}
 
 
 </div>

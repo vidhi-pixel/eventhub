@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Customer Dashboard</title>
+</head>
+<body>
+
+<h1>Customer Dashboard</h1>
+<p>Welcome, {{ request.user.username }}</p>
+
+<hr>
+
+<ul>
+    <li>Browse Events</li>
+    <li>My Bookings</li>
+    <li>Profile</li>
+</ul>
+
+<a href="{% url 'logout' %}">Logout</a>
+
+</body>
+</html>
